@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://almogd88.github.io/andi-duek/sitemap.xml
